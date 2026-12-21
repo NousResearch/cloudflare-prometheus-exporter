@@ -40,7 +40,7 @@
 	"kv_namespaces": [
 		{
 			"binding": "CONFIG_KV",
-			"id": ""
+			"id": "521fa390372c4445a18a53f33335c189"
 		}
 	],
 	"ratelimits": [
@@ -63,7 +63,7 @@
 		"ACCOUNT_LIST_CACHE_TTL_SECONDS": 600,
 		"ZONE_LIST_CACHE_TTL_SECONDS": 1800,
 		"SSL_CERTS_CACHE_TTL_SECONDS": 1800,
-		"HOST_METRICS_ALLOWLIST": "",
+		"HOST_METRICS_ALLOWLIST": "artifacts-api.nousresearch.com,artifacts-api.staging-nousresearch.com,portal.nousresearch.com,connector-gateway.nousresearch.com",
 		"HOST_METRICS_DELAY_SECONDS": 60,
 		"EXCLUDE_HOST": false,
 		"CF_HTTP_STATUS_GROUP": false,
